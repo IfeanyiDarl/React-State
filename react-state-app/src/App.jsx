@@ -8,7 +8,7 @@ class App extends Component {
       Person: {
         fullName: 'Jane Doe',
         bio: 'Passionate full-stack developer who loves creating intuitive user experiences.',
-        imgSrc: 'https://via.placeholder.com/150',
+        imgSrc: 'https://images.unsplash.com/photo-1739133783212-e1c93795d9c7?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
         profession: 'Software Engineer',
       },
       shows: false,
